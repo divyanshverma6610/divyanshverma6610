@@ -4,7 +4,7 @@
 
 # Divyansh Verma
 
-Line by line, I make pixels shine. I built Infinite Tile Gallery so two people who never meet can still make something together. Somewhere on the canvas, their drawings end up side by side.
+Line by line, I make pixels shine.
 
 ## Selected work
 
