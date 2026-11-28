@@ -1,0 +1,46 @@
+<p align="center">
+  <img src="assets/first-contact.svg" width="100%" alt="First contact. Two hands drawn in ASCII reach across a black field. Their fingertips meet, pause, and drift apart.">
+</p>
+
+# Divyansh Verma
+
+I’m a web developer studying at **GLA University in Mathura**. I built Infinite Tile Gallery so two people who never meet can still make something together. Somewhere on the canvas, their drawings end up side by side.
+
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/divyanshverma6610/infinite-tile-gallery"><img src="assets/tile-spiral.svg" width="440" alt="Little drawings appear in an outward spiral."></a>
+      <br><strong><a href="https://github.com/divyanshverma6610/infinite-tile-gallery">Infinite Tile Gallery</a></strong>
+      <br>Draw a 32 × 32 tile. The gallery places it in a spiral beside everyone else’s.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://opentodoboard.vercel.app/"><img src="assets/todo.svg" width="440" alt="An ASCII cursor checks off three tasks."></a>
+      <br><strong><a href="https://opentodoboard.vercel.app/">OpenTodoBoard</a></strong>
+      <br>Leave a task for someone else or check one off for the team. <a href="https://github.com/divyanshverma6610/todoList">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/divyanshverma6610/GavelAi"><img src="assets/gavel.svg" width="440" alt="An ASCII gavel swings down onto a block."></a>
+      <br><strong><a href="https://github.com/divyanshverma6610/GavelAi">GavelAI</a></strong>
+      <br>Confess to taking the last slice of pizza. The gavel falls and a simulated judge delivers the verdict.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/divyanshverma6610/AniStream"><img src="assets/film.svg" width="440" alt="An ASCII runner moves across a strip of film."></a>
+      <br><strong><a href="https://github.com/divyanshverma6610/AniStream">AniStream</a></strong>
+      <br>Browse anime by genre, keep a watchlist, and pick up an episode where you left off.
+    </td>
+  </tr>
+</table>
+
+## Tools I work with
+
+I build interfaces with **React**, **TypeScript**, and **Tailwind CSS**. In the gallery, **Next.js** handles tile submissions and **Drizzle ORM** stores each drawing and its coordinates in **PostgreSQL**.
+
+## Get in touch
+
+[Connect on LinkedIn](https://www.linkedin.com/in/divyanshverma6610/) · [Browse my repositories](https://github.com/divyanshverma6610?tab=repositories)
+
+<img src="assets/signature.svg" width="100%" alt="A pulse travels across a line of ASCII characters and lights up the initials DV.">
