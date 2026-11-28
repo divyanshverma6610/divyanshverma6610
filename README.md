@@ -4,7 +4,7 @@
 
 # Divyansh Verma
 
-I’m a web developer studying at **GLA University in Mathura**. I built Infinite Tile Gallery so two people who never meet can still make something together. Somewhere on the canvas, their drawings end up side by side.
+I write the code that makes pixels glow. I built Infinite Tile Gallery so two people who never meet can still make something together. Somewhere on the canvas, their drawings end up side by side.
 
 ## Selected work
 
