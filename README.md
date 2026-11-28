@@ -39,6 +39,10 @@ Line by line, I make pixels shine.
 
 I build interfaces with **React**, **TypeScript**, and **Tailwind CSS**. In the gallery, **Next.js** handles tile submissions and **Drizzle ORM** stores each drawing and its coordinates in **PostgreSQL**.
 
+## Contributions
+
+<img src="assets/contributions.svg" width="100%" alt="An animated black-and-white skyline of my GitHub activity. Each tower is one day, and its height shows how many contributions I made.">
+
 ## Get in touch
 
 [Connect on LinkedIn](https://www.linkedin.com/in/divyanshverma6610/) · [Browse my repositories](https://github.com/divyanshverma6610?tab=repositories)
