@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="426" viewBox="0 0 1000 426" role="img" aria-labelledby="title desc">
-<title id="title">Contribution skyline</title><desc id="desc">180 contributions from 2025-11-23 through 2026-11-28. One tower per active day. Higher towers show more contributions.</desc>
+<title id="title">Contributions</title><desc id="desc">180 contributions from 2025-11-23 through 2026-11-28. One tower per active day. Higher towers show more contributions.</desc>
 <style>
 text{font-family:monospace;fill:#eee}.heading,.number{font-family:Georgia,serif}.heading{font-size:43px;font-style:italic}.number{font-size:40px}.label{font-size:13px;letter-spacing:1px;fill:#bbb}.month{font-size:14px;fill:#aaa}
 .tower{animation:rise 9s ease-in-out infinite;animation-delay:var(--delay)}
