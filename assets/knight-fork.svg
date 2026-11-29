@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="252" viewBox="0 0 640 252" role="img" aria-labelledby="title description">
+  <title id="title">Knight fork</title>
+  <desc id="description">White plays Nd6+, attacking the king on e8 and the rook on b7. The position resets and repeats.</desc>
+  <defs>
+    <pattern id="squares" width="50" height="50" patternUnits="userSpaceOnUse">
+      <rect width="50" height="50" fill="#343434"/>
+      <path d="M0 0h25v25H0z M25 25h25v25H25z" fill="#787878"/>
+    </pattern>
+    <!-- Silhouettes are drawn in a 25-unit square, including the outline. -->
+    <g id="king" stroke-linejoin="round">
+      <path d="M11 2h3v3h3v2h-3v2h-3V7H8V5h3z M6 9q3-3 6.5 1Q17 6 20 10q2 3-2 7H7q-4-5-1-8z M7 18h11l2 4H5z"/>
+    </g>
+    <path id="rook" stroke-linejoin="round" d="M5 3h3v3h3V3h3v3h3V3h3v6l-3 2 1 7 2 2v2H5v-2l2-2 1-7-3-2z"/>
+    <g id="horse" stroke-linejoin="round">
+      <path d="M4 22v-3h2q1-5 7-9l-5 3-4-1 1-4 5-4 1-3 3 2 2-2 1 4q5 4 4 14l1 3z"/>
+      <path d="M10 7h2 M6 19h14" fill="none"/>
+    </g>
+  </defs>
+  <style>
+    .board-label, .notation { font-family: 'DejaVu Sans Mono', monospace; }
+    .jump { transform: translate(25px,-50px); }
+    @media (prefers-reduced-motion: no-preference) {
+      .jump { animation: fork 6s ease-in-out infinite; }
+      .targets { animation: reveal 6s ease-in-out infinite; }
+      @keyframes fork {
+        0%, 17%, 94%, 100% { transform: translate(0,0); }
+        26% { transform: translate(7px,-37px); }
+        35%, 80% { transform: translate(25px,-50px); }
+      }
+      @keyframes reveal {
+        0%, 32%, 84%, 100% { opacity: 0; }
+        42%, 75% { opacity: 1; }
+      }
+    }
+  </style>
+  <rect width="640" height="252" rx="10" fill="#101010"/>
+  <g transform="translate(38 18)">
+    <rect width="200" height="200" fill="url(#squares)" stroke="#999"/>
+    <g class="board-label" fill="#aaa" font-size="9" text-anchor="middle">
+      <text x="-11" y="16">8</text><text x="-11" y="41">7</text>
+      <text x="-11" y="66">6</text><text x="-11" y="91">5</text>
+      <text x="-11" y="116">4</text><text x="-11" y="141">3</text>
+      <text x="-11" y="166">2</text><text x="-11" y="191">1</text>
+      <text x="12.5" y="215">a</text><text x="37.5" y="215">b</text>
+      <text x="62.5" y="215">c</text><text x="87.5" y="215">d</text>
+      <text x="112.5" y="215">e</text><text x="137.5" y="215">f</text>
+      <text x="162.5" y="215">g</text><text x="187.5" y="215">h</text>
+    </g>
+    <g class="targets" fill="none" stroke="#fff">
+      <path d="M87.5 62.5 112.5 12.5 M87.5 62.5 37.5 37.5" stroke-dasharray="2 3"/>
+      <path d="M101 1h23v23h-23z M26 26h23v23H26z"/>
+    </g>
+    <g fill="#191919" stroke="#efefef" stroke-width="1.1">
+      <use href="#king" x="100"/>
+      <use href="#rook" x="25" y="25"/>
+    </g>
+    <g fill="#fafafa" stroke="#151515" stroke-width="1.3">
+      <use href="#king" x="150" y="175"/>
+      <g transform="translate(50 100)"><g class="jump"><use href="#horse"/></g></g>
+    </g>
+  </g>
+  <g transform="translate(284 0)">
+    <path d="M0 66h304 M0 181h304" stroke="#4e4e4e"/>
+    <text x="0" y="125" font-family="Georgia, serif" font-size="52" fill="#f4f4f4">Knight fork</text>
+    <text class="notation" x="2" y="157" font-size="19" fill="#ccc">1. Nd6+</text>
+  </g>
+</svg>

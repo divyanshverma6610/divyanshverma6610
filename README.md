@@ -47,4 +47,4 @@ I build interfaces with **React**, **TypeScript**, and **Tailwind CSS**. In the 
 
 [Connect on LinkedIn](https://www.linkedin.com/in/divyanshverma6610/) · [Browse my repositories](https://github.com/divyanshverma6610?tab=repositories)
 
-<img src="assets/signature.svg" width="100%" alt="A pulse travels across a line of ASCII characters and lights up the initials DV.">
+<img src="assets/knight-fork.svg" width="100%" alt="A white knight jumps from c4 to d6, putting the black king in check and threatening the rook on b7.">
