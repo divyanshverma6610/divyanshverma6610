@@ -4,7 +4,7 @@
 
 # Divyansh Verma
 
-Line by line, I make pixels shine. [Visit my portfolio](https://divyansh-verma-portfolio.vercel.app/).
+Line by line, I make pixels shine. [Visit my portfolio](https://www.divyanshverma.in/).
 
 ## Selected work
 
