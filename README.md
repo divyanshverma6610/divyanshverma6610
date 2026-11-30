@@ -33,6 +33,15 @@ Line by line, I make pixels shine. [Visit my portfolio](https://www.divyanshverm
       <br>Browse anime by genre, keep a watchlist, and pick up an episode where you left off.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="https://profile-editor-101.vercel.app/"><img src="assets/profile-editor.svg" width="440" alt="A scan turns a halftone portrait into ASCII characters."></a>
+    </td>
+    <td width="50%" valign="middle">
+      <strong><a href="https://profile-editor-101.vercel.app/">Profile Editor</a></strong>
+      <br>Turn a photo into an ASCII portrait, a halftone print, or a spiral drawing. Export your print as PNG or SVG. <a href="https://github.com/divyanshverma6610/profile-editor-101">Source</a>
+    </td>
+  </tr>
 </table>
 
 ## Tools I work with
