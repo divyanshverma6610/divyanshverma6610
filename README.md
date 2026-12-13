@@ -34,12 +34,20 @@ Line by line, I make pixels shine. [Visit my portfolio](https://www.divyanshverm
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="middle">
+    <td width="50%" valign="top">
       <a href="https://profile-editor-101.vercel.app/"><img src="assets/profile-editor.svg" width="440" alt="A scan turns a halftone portrait into ASCII characters."></a>
-    </td>
-    <td width="50%" valign="middle">
-      <strong><a href="https://profile-editor-101.vercel.app/">Profile Editor</a></strong>
+      <br><strong><a href="https://profile-editor-101.vercel.app/">Profile Editor</a></strong>
       <br>Turn a photo into an ASCII portrait, a halftone print, or a spiral drawing. Export your print as PNG or SVG. <a href="https://github.com/divyanshverma6610/profile-editor-101">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://diwar-kagaz.vercel.app/">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/diwar-kagaz-still.png">
+          <img src="assets/diwar-kagaz.svg" width="440" alt="A moonlit ASCII mountain wallpaper on a desktop and phone.">
+        </picture>
+      </a>
+      <br><strong><a href="https://diwar-kagaz.vercel.app/">Diwar Kagaz</a></strong>
+      <br>Preview still and live wallpapers for your phone or desktop. Save your favorites and download the originals. <a href="https://github.com/divyanshverma6610/diwar-kagaz">Source</a>
     </td>
   </tr>
 </table>
