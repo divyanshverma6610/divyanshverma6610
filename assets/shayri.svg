@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="456" height="210" viewBox="0 0 456 210" role="img" aria-labelledby="title desc">
+  <title id="title">Shayri</title>
+  <desc id="desc">An ASCII typewriter types two lines on a sheet of paper. Tumne likha 'chaand', maine padha 'tum'.</desc>
+  <style>
+    text { font-family: 'DejaVu Sans Mono', Consolas, 'Liberation Mono', monospace; font-weight: 600; white-space: pre }
+    .first { animation: line1 8s infinite }
+    .second { animation: line2 8s infinite }
+    .sheet { animation: feed 8s infinite }
+    .stars { animation: glimmer 2.6s ease-in-out infinite alternate }
+    .key { animation: strike 8s infinite }
+    @keyframes line1 {
+      0%, 5% { width: 0; animation-timing-function: steps(21) }
+      32%, 100% { width: 176px }
+    }
+    @keyframes line2 {
+      0%, 41% { width: 0; animation-timing-function: steps(18) }
+      64%, 100% { width: 151px }
+    }
+    @keyframes feed {
+      0%, 34% { transform: translateY(24px); opacity: 1 }
+      39%, 91% { transform: translateY(0); opacity: 1 }
+      97% { transform: translateY(-12px); opacity: 0 }
+      98% { transform: translateY(24px); opacity: 0 }
+      100% { transform: translateY(24px); opacity: 1 }
+    }
+    @keyframes strike {
+      0%, 5%, 32%, 41%, 64%, 100% { opacity: 0 }
+      6%, 31%, 42%, 63% { opacity: 1 }
+    }
+    @keyframes glimmer { from { opacity: .32 } to { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) {
+      .first, .second, .sheet, .stars, .key { animation: none }
+    }
+  </style>
+  <defs>
+    <clipPath id="first"><rect class="first" x="140" y="30" width="176" height="22"/></clipPath>
+    <clipPath id="second"><rect class="second" x="140" y="54" width="151" height="22"/></clipPath>
+  </defs>
+  <rect width="456" height="210" fill="#080808"/>
+  <g fill="#aaa" font-size="14" class="stars">
+    <text x="54" y="58">+</text><text x="84" y="34">.</text>
+    <text x="389" y="81">*</text><text x="373" y="52">.</text>
+  </g>
+  <g fill="#777" font-size="14">
+    <text x="84" y="73">*</text><text x="354" y="35">+</text>
+  </g>
+  <g class="sheet">
+    <path d="M124 17H318L332 31V106H124Z" fill="#eee"/>
+    <path d="M318 17V31H332Z" fill="#9b9b9b"/>
+    <g font-size="14" fill="#111">
+      <text x="140" y="46" textLength="176" lengthAdjust="spacingAndGlyphs" clip-path="url(#first)">Tumne likha 'chaand',</text>
+      <text x="140" y="70" textLength="151" lengthAdjust="spacingAndGlyphs" clip-path="url(#second)">maine padha 'tum'.</text>
+    </g>
+  </g>
+  <rect x="108" y="96" width="240" height="36" fill="#080808"/>
+  <g text-anchor="middle" font-size="14" fill="#ddd" xml:space="preserve">
+    <text x="228" y="101">[]==|_____________\|/_____________|==[]</text>
+    <text x="228" y="115">    |=============V=============|    </text>
+    <text x="228" y="129">   /  o o o o o o o o o o o o o  \   </text>
+    <text x="228" y="143">  /    o o o o o o o o o o o o    \  </text>
+    <text x="228" y="157"> /      o o o o o o o o o o o      \ </text>
+    <text x="228" y="171">|        [_________________]        |</text>
+    <text x="228" y="185">'==================================='</text>
+    <text x="228" y="196" fill="#888">    ^^                         ^^    </text>
+    <text x="228" y="91" class="key" opacity="0" fill="#111">^</text>
+  </g>
+</svg>

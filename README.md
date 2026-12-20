@@ -50,6 +50,20 @@ Line by line, I make pixels shine. [Visit my portfolio](https://www.divyanshverm
       <br>Preview still and live wallpapers for your phone or desktop. Save your favorites and download the originals. <a href="https://github.com/divyanshverma6610/diwar-kagaz">Source</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="https://shayri.divyanshverma.in/">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/shayri-still.png">
+          <img src="assets/shayri.svg" width="440" alt="An ASCII typewriter types a couplet. Tumne likha ‘chaand’, maine padha ‘tum’.">
+        </picture>
+      </a>
+    </td>
+    <td width="50%" valign="middle">
+      <strong><a href="https://shayri.divyanshverma.in/">Shayri</a></strong>
+      <br>Turn a thought into a short poem in Hindi, Hinglish, or English. Save your favorites or copy a verse to share.
+    </td>
+  </tr>
 </table>
 
 ## Tools I work with
